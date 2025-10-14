@@ -1,17 +1,17 @@
 package com.ayalasolis.notifications.common.mapper;
 
+import com.ayalasolis.notifications.adapters.out.persistence.NotificationJpaEntity;
+import com.ayalasolis.notifications.domain.model.Notification;
 import java.time.Instant;
 import java.util.LinkedHashMap;
 import java.util.Map;
 import java.util.UUID;
 import javax.annotation.processing.Generated;
 import org.springframework.stereotype.Component;
-import com.ayalasolis.notifications.adapters.out.persistence.NotificationJpaEntity;
-import com.ayalasolis.notifications.domain.model.Notification;
 
 @Generated(
     value = "org.mapstruct.ap.MappingProcessor",
-    date = "2025-10-14T14:48:43-0300",
+    date = "2025-10-14T18:39:30-0300",
     comments = "version: 1.5.5.Final, compiler: javac, environment: Java 21.0.8 (Amazon.com Inc.)"
 )
 @Component
