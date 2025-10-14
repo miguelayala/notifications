@@ -6,7 +6,7 @@ import com.ayalasolis.notifications.domain.port.in.MarkAllNotificationsReadUseCa
 import com.ayalasolis.notifications.domain.port.in.MarkNotificationReadUseCase;
 import com.ayalasolis.notifications.domain.port.out.NotificationRepositoryPort;
 import com.ayalasolis.notifications.domain.model.Notification;
-import works.fintech.notifications.domain.port.in.*;
+import com.ayalasolis.notifications.domain.port.in.*;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
